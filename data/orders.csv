@@ -1,0 +1,151 @@
+order_id,city,courier,order_date,promised_date,delivered_date,delay_reason
+ORD0001,Coimbatore,BlueArrow,2026-12-02,2026-12-08,2026-12-06,
+ORD0002,Pune,EcoCart,2026-11-28,2026-12-04,2026-12-07,"Item out of stock, awaiting restock"
+ORD0003,Mumbai,SpeedEx,2026-11-19,2026-11-26,2026-11-24,
+ORD0004,Mumbai,BlueArrow,2026-11-24,2026-11-28,2026-11-28,
+ORD0005,Mumbai,EcoCart,2026-11-26,2026-12-01,2026-12-04,Sorting hub congestion
+ORD0006,Pune,EcoCart,2026-11-05,2026-11-10,2026-11-10,
+ORD0007,Coimbatore,QuickShip,2026-11-01,2026-11-06,2026-11-05,
+ORD0008,Mumbai,MetroPost,2026-10-11,2026-10-18,2026-10-24,Warehouse packing backlog
+ORD0009,Bengaluru,BlueArrow,2026-10-29,2026-11-04,2026-11-09,Incorrect pin code on label
+ORD0010,Coimbatore,BlueArrow,2026-11-02,2026-11-07,2026-11-06,
+ORD0011,Bengaluru,SpeedEx,2026-11-08,2026-11-12,2026-11-11,
+ORD0012,Kolkata,BlueArrow,2026-10-29,2026-11-01,2026-10-30,
+ORD0013,Chennai,MetroPost,2026-10-18,2026-10-25,2026-10-25,
+ORD0014,Hyderabad,BlueArrow,2026-10-21,2026-10-24,2026-10-23,
+ORD0015,Hyderabad,EcoCart,2026-11-13,2026-11-17,2026-11-21,Payment verification pending
+ORD0016,Kolkata,QuickShip,2026-11-18,2026-11-25,2026-11-23,
+ORD0017,Hyderabad,MetroPost,2026-10-15,2026-10-18,2026-10-17,
+ORD0018,Bengaluru,BlueArrow,2026-10-31,2026-11-06,2026-11-11,Incorrect pin code on label
+ORD0019,Kolkata,SpeedEx,2026-10-21,2026-10-28,2026-10-27,
+ORD0020,Hyderabad,EcoCart,2026-10-31,2026-11-07,2026-11-06,
+ORD0021,Pune,BlueArrow,2026-11-28,2026-12-02,2026-12-02,
+ORD0022,Hyderabad,EcoCart,2026-12-06,2026-12-09,2026-12-09,
+ORD0023,Mumbai,MetroPost,2026-11-30,2026-12-04,2026-12-05,Warehouse packing backlog
+ORD0024,Delhi,BlueArrow,2026-10-11,2026-10-16,2026-10-19,Vehicle breakdown at hub
+ORD0025,Kolkata,QuickShip,2026-12-04,2026-12-11,,Warehouse packing backlog
+ORD0026,Chennai,EcoCart,2026-10-17,2026-10-24,2026-10-24,
+ORD0027,Pune,QuickShip,2026-10-11,2026-10-17,2026-10-15,
+ORD0028,Hyderabad,EcoCart,2026-11-22,2026-11-25,2026-11-27,Payment verification pending
+ORD0029,Pune,EcoCart,2026-12-04,2026-12-07,2026-12-06,
+ORD0030,Bengaluru,MetroPost,2026-10-21,2026-10-27,2026-10-28,"Item out of stock, awaiting restock"
+ORD0031,Mumbai,EcoCart,2026-10-14,2026-10-19,2026-10-25,Vehicle breakdown at hub
+ORD0032,Kolkata,QuickShip,2026-10-15,2026-10-22,2026-10-21,
+ORD0033,Mumbai,EcoCart,2026-10-27,2026-11-01,2026-10-30,
+ORD0034,Bengaluru,BlueArrow,2026-12-08,2026-12-11,2026-12-10,
+ORD0035,Delhi,MetroPost,2026-12-09,2026-12-14,,Warehouse packing backlog
+ORD0036,Pune,SpeedEx,2026-12-01,2026-12-05,2026-12-04,
+ORD0037,Hyderabad,SpeedEx,2026-11-06,2026-11-12,2026-11-12,
+ORD0038,Mumbai,QuickShip,2026-11-13,2026-11-17,2026-11-17,
+ORD0039,Chennai,MetroPost,2026-11-22,2026-11-28,2026-12-03,Payment verification pending
+ORD0040,Pune,MetroPost,2026-11-10,2026-11-15,2026-11-15,
+ORD0041,Chennai,MetroPost,2026-12-09,2026-12-13,,"Item out of stock, awaiting restock"
+ORD0042,Chennai,BlueArrow,2026-11-20,2026-11-24,2026-11-25,Warehouse packing backlog
+ORD0043,Coimbatore,EcoCart,2026-11-05,2026-11-09,2026-11-09,
+ORD0044,Pune,EcoCart,2026-11-26,2026-11-30,2026-11-29,
+ORD0045,Pune,EcoCart,2026-11-20,2026-11-24,2026-11-30,Payment verification pending
+ORD0046,Bengaluru,QuickShip,2026-11-26,2026-11-29,2026-11-29,
+ORD0047,Pune,MetroPost,2026-10-11,2026-10-15,2026-10-16,Incorrect pin code on label
+ORD0048,Hyderabad,QuickShip,2026-11-26,2026-12-02,2026-12-03,Payment verification pending
+ORD0049,Chennai,QuickShip,2026-11-18,2026-11-21,2026-11-19,
+ORD0050,Delhi,QuickShip,2026-11-26,2026-11-30,,Warehouse packing backlog
+ORD0051,Hyderabad,BlueArrow,2026-12-08,2026-12-15,,Payment verification pending
+ORD0052,Delhi,SpeedEx,2026-11-24,2026-11-28,2026-11-28,
+ORD0053,Pune,MetroPost,2026-11-19,2026-11-26,2026-11-25,
+ORD0054,Kolkata,QuickShip,2026-11-17,2026-11-21,2026-11-20,
+ORD0055,Coimbatore,EcoCart,2026-11-16,2026-11-23,2026-11-22,
+ORD0056,Coimbatore,BlueArrow,2026-10-27,2026-10-31,2026-10-29,
+ORD0057,Pune,QuickShip,2026-10-19,2026-10-23,2026-10-22,
+ORD0058,Pune,EcoCart,2026-10-26,2026-10-31,2026-10-30,
+ORD0059,Kolkata,BlueArrow,2026-11-21,2026-11-28,2026-12-02,"Item out of stock, awaiting restock"
+ORD0060,Delhi,SpeedEx,2026-11-06,2026-11-13,2026-11-13,
+ORD0061,Kolkata,SpeedEx,2026-10-21,2026-10-27,2026-10-25,
+ORD0062,Kolkata,MetroPost,2026-10-25,2026-10-30,2026-11-04,"Item out of stock, awaiting restock"
+ORD0063,Bengaluru,QuickShip,2026-11-05,2026-11-11,2026-11-09,
+ORD0064,Kolkata,BlueArrow,2026-12-05,2026-12-12,,Customer not available at address
+ORD0065,Delhi,QuickShip,2026-10-27,2026-11-01,2026-10-31,
+ORD0066,Chennai,MetroPost,2026-10-28,2026-11-01,2026-11-02,Payment verification pending
+ORD0067,Bengaluru,BlueArrow,2026-11-15,2026-11-19,2026-11-18,
+ORD0068,Bengaluru,EcoCart,2026-10-16,2026-10-21,2026-10-19,
+ORD0069,Kolkata,QuickShip,2026-11-25,2026-11-30,2026-12-06,Sorting hub congestion
+ORD0070,Delhi,BlueArrow,2026-12-05,2026-12-08,2026-12-07,
+ORD0071,Hyderabad,MetroPost,2026-11-26,2026-11-29,2026-11-29,
+ORD0072,Bengaluru,BlueArrow,2026-10-12,2026-10-15,2026-10-17,Sorting hub congestion
+ORD0073,Kolkata,MetroPost,2026-12-01,2026-12-08,2026-12-07,
+ORD0074,Kolkata,BlueArrow,2026-11-18,2026-11-22,2026-11-21,
+ORD0075,Coimbatore,SpeedEx,2026-11-05,2026-11-11,,Payment verification pending
+ORD0076,Hyderabad,MetroPost,2026-11-10,2026-11-13,2026-11-14,Customer not available at address
+ORD0077,Delhi,SpeedEx,2026-10-27,2026-11-01,2026-10-30,
+ORD0078,Pune,SpeedEx,2026-12-08,2026-12-11,,Payment verification pending
+ORD0079,Pune,QuickShip,2026-11-10,2026-11-17,2026-11-20,Sorting hub congestion
+ORD0080,Bengaluru,SpeedEx,2026-12-05,2026-12-09,2026-12-08,
+ORD0081,Chennai,BlueArrow,2026-11-23,2026-11-30,2026-11-30,
+ORD0082,Bengaluru,SpeedEx,2026-11-07,2026-11-14,2026-11-14,
+ORD0083,Bengaluru,EcoCart,2026-11-18,2026-11-21,2026-11-21,
+ORD0084,Delhi,QuickShip,2026-10-30,2026-11-03,2026-11-01,
+ORD0085,Mumbai,SpeedEx,2026-11-05,2026-11-10,2026-11-08,
+ORD0086,Mumbai,BlueArrow,2026-10-25,2026-10-31,2026-10-31,
+ORD0087,Pune,SpeedEx,2026-11-30,2026-12-07,2026-12-06,
+ORD0088,Delhi,MetroPost,2026-11-28,2026-12-05,2026-12-09,"Item out of stock, awaiting restock"
+ORD0089,Kolkata,BlueArrow,2026-10-29,2026-11-03,2026-11-03,
+ORD0090,Hyderabad,QuickShip,2026-11-08,2026-11-12,2026-11-11,
+ORD0091,Coimbatore,EcoCart,2026-12-08,2026-12-13,,"Item out of stock, awaiting restock"
+ORD0092,Pune,EcoCart,2026-11-20,2026-11-26,2026-11-24,
+ORD0093,Kolkata,SpeedEx,2026-12-07,2026-12-10,2026-12-10,
+ORD0094,Pune,SpeedEx,2026-10-27,2026-11-02,2026-10-31,
+ORD0095,Bengaluru,SpeedEx,2026-11-18,2026-11-22,2026-11-20,
+ORD0096,Mumbai,BlueArrow,2026-10-28,2026-11-04,2026-11-02,
+ORD0097,Pune,BlueArrow,2026-11-18,2026-11-21,2026-11-21,
+ORD0098,Delhi,EcoCart,2026-12-01,2026-12-07,2026-12-07,
+ORD0099,Hyderabad,BlueArrow,2026-11-30,2026-12-03,2026-12-02,
+ORD0100,Mumbai,MetroPost,2026-11-16,2026-11-21,,Heavy rain disrupted route
+ORD0101,Coimbatore,SpeedEx,2026-11-23,2026-11-29,2026-11-28,
+ORD0102,Hyderabad,EcoCart,2026-11-02,2026-11-08,2026-11-07,
+ORD0103,Delhi,EcoCart,2026-11-05,2026-11-11,2026-11-11,
+ORD0104,Delhi,MetroPost,2026-12-07,2026-12-11,,Warehouse packing backlog
+ORD0105,Hyderabad,QuickShip,2026-10-26,2026-11-02,2026-11-06,"Item out of stock, awaiting restock"
+ORD0106,Pune,SpeedEx,2026-11-29,2026-12-03,2026-12-01,
+ORD0107,Coimbatore,BlueArrow,2026-12-05,2026-12-08,2026-12-08,
+ORD0108,Pune,BlueArrow,2026-10-21,2026-10-27,2026-10-29,Warehouse packing backlog
+ORD0109,Kolkata,EcoCart,2026-11-02,2026-11-05,2026-11-03,
+ORD0110,Kolkata,EcoCart,2026-12-07,2026-12-11,,Customer not available at address
+ORD0111,Kolkata,SpeedEx,2026-11-26,2026-12-03,2026-12-02,
+ORD0112,Bengaluru,EcoCart,2026-11-22,2026-11-27,2026-12-03,Heavy rain disrupted route
+ORD0113,Chennai,SpeedEx,2026-10-12,2026-10-19,2026-10-18,
+ORD0114,Hyderabad,MetroPost,2026-11-02,2026-11-09,2026-11-08,
+ORD0115,Coimbatore,SpeedEx,2026-12-03,2026-12-06,2026-12-07,Customer not available at address
+ORD0116,Chennai,EcoCart,2026-12-04,2026-12-07,2026-12-06,
+ORD0117,Kolkata,MetroPost,2026-11-12,2026-11-17,2026-11-22,Warehouse packing backlog
+ORD0118,Pune,MetroPost,2026-10-27,2026-11-02,2026-11-08,"Item out of stock, awaiting restock"
+ORD0119,Mumbai,SpeedEx,2026-11-30,2026-12-07,2026-12-06,
+ORD0120,Coimbatore,EcoCart,2026-10-29,2026-11-04,2026-11-04,
+ORD0121,Coimbatore,BlueArrow,2026-12-07,2026-12-14,,Customer not available at address
+ORD0122,Chennai,SpeedEx,2026-11-14,2026-11-18,2026-11-16,
+ORD0123,Bengaluru,SpeedEx,2026-11-19,2026-11-24,2026-11-25,Sorting hub congestion
+ORD0124,Bengaluru,MetroPost,2026-10-21,2026-10-27,2026-11-02,Heavy rain disrupted route
+ORD0125,Hyderabad,BlueArrow,2026-10-26,2026-11-02,,Vehicle breakdown at hub
+ORD0126,Kolkata,SpeedEx,2026-10-29,2026-11-04,2026-11-02,
+ORD0127,Bengaluru,MetroPost,2026-12-02,2026-12-09,2026-12-09,
+ORD0128,Kolkata,EcoCart,2026-11-15,2026-11-19,2026-11-19,
+ORD0129,Chennai,SpeedEx,2026-11-01,2026-11-05,2026-11-05,
+ORD0130,Pune,SpeedEx,2026-11-30,2026-12-05,2026-12-04,
+ORD0131,Coimbatore,QuickShip,2026-12-07,2026-12-10,2026-12-08,
+ORD0132,Chennai,BlueArrow,2026-10-11,2026-10-18,2026-10-18,
+ORD0133,Delhi,QuickShip,2026-12-05,2026-12-11,2026-12-09,
+ORD0134,Chennai,MetroPost,2026-11-18,2026-11-23,2026-11-28,Customer not available at address
+ORD0135,Pune,EcoCart,2026-11-15,2026-11-22,2026-11-20,
+ORD0136,Delhi,SpeedEx,2026-11-19,2026-11-23,2026-11-22,
+ORD0137,Mumbai,SpeedEx,2026-10-20,2026-10-25,2026-10-23,
+ORD0138,Hyderabad,SpeedEx,2026-11-09,2026-11-15,2026-11-18,Sorting hub congestion
+ORD0139,Chennai,QuickShip,2026-10-26,2026-10-30,2026-11-03,"Item out of stock, awaiting restock"
+ORD0140,Chennai,SpeedEx,2026-12-02,2026-12-07,2026-12-05,
+ORD0141,Kolkata,SpeedEx,2026-11-09,2026-11-14,2026-11-12,
+ORD0142,Pune,EcoCart,2026-10-20,2026-10-23,2026-10-23,
+ORD0143,Coimbatore,QuickShip,2026-10-21,2026-10-28,2026-10-29,"Item out of stock, awaiting restock"
+ORD0144,Coimbatore,MetroPost,2026-12-04,2026-12-07,,Vehicle breakdown at hub
+ORD0145,Delhi,BlueArrow,2026-11-30,2026-12-06,2026-12-06,
+ORD0146,Delhi,QuickShip,2026-11-03,2026-11-08,2026-11-13,Payment verification pending
+ORD0147,Mumbai,QuickShip,2026-10-23,2026-10-27,2026-10-30,Payment verification pending
+ORD0148,Delhi,MetroPost,2026-10-16,2026-10-22,2026-10-22,
+ORD0149,Kolkata,MetroPost,2026-12-01,2026-12-08,2026-12-06,
+ORD0150,Pune,SpeedEx,2026-11-10,2026-11-16,,Vehicle breakdown at hub
